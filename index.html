@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Muzammil Travel & Tours</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f3f6fa;color:#172b45}
+header{background:#082b50;color:white;padding:25px 15px;text-align:center}
+header h1{margin:0;font-size:25px}
+header p{color:#d8e8f7}
+.hero{text-align:center;padding:35px 15px;background:#104c78;color:white}
+.hero h2{font-size:27px}
+.container{max-width:600px;margin:25px auto;padding:20px}
+.card{background:white;padding:22px;border-radius:14px;box-shadow:0 3px 15px #ccd5df}
+label{display:block;margin-top:15px;font-weight:bold}
+input,select{width:100%;padding:13px;margin-top:7px;border:1px solid #ccd5df;border-radius:7px;font-size:16px}
+button{width:100%;padding:15px;background:#c99b35;color:white;border:0;border-radius:8px;font-size:17px;font-weight:bold;margin-top:22px}
+footer{text-align:center;background:#082b50;color:white;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>AL MUZAMMIL</h1>
+<p>TRAVEL & TOURS</p>
+</header>
+<section class="hero">
+<h2>Explore The World With Us</h2>
+<p>Your Journey Begins Here!</p>
+</section>
+<div class="container">
+<div class="card">
+<h2>✈ Worldwide Flight Booking</h2>
+<form id="flightForm">
+<label>From</label>
+<input id="from" placeholder="Departure City" required>
+<label>To</label>
+<input id="to" placeholder="Destination City" required>
+<label>Departure Date</label>
+<input id="date" type="date" required>
+<label>Trip Type</label>
+<select id="trip">
+<option>One Way</option>
+<option>Round Trip</option>
+</select>
+<label>Passengers</label>
+<select id="passengers">
+<option>1</option><option>2</option>
+<option>3</option><option>4</option>
+<option>5</option>
+</select>
+<button type="submit">SEARCH FLIGHTS</button>
+</form>
+<p id="message"></p>
+</div>
+</div>
+<footer>
+<h3>AL MUZAMMIL TRAVEL & TOURS</h3>
+<p>Worldwide Ticketing | Visa | Umrah Packages</p>
+<p>Professional Travel Services</p>
+</footer>
+<script>
+document.getElementById("flightForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").innerText=
+"Your flight search request is ready. Live flight API connection will be added in the next stage.";
+});
+</script>
+</body>
+</html>
