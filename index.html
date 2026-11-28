@@ -62,12 +62,28 @@ footer{background:#041426;color:#cbd5e1;text-align:center;padding:18px;font-size
 <div class="grid">
 <div class="field">
 <label>From</label>
-<input id="from" placeholder="e.g. Lahore (LHE)" required>
-</div>
+<input id="from" list="airports" placeholder="Select departure airport" required>
 <div class="field">
 <label>To</label>
-<input id="to" placeholder="e.g. Dubai (DXB)" required>
+<input id="to" list="airports" placeholder="Select destination airport" required>
 </div>
+  <datalist id="airports">
+<option value="Lahore (LHE)">
+<option value="Islamabad (ISB)">
+<option value="Karachi (KHI)">
+<option value="Faisalabad (LYP)">
+<option value="Dubai (DXB)">
+<option value="Abu Dhabi (AUH)">
+<option value="Sharjah (SHJ)">
+<option value="Jeddah (JED)">
+<option value="Riyadh (RUH)">
+<option value="Istanbul (IST)">
+<option value="London Heathrow (LHR)">
+<option value="Doha (DOH)">
+<option value="Bahrain (BAH)">
+<option value="Kuala Lumpur (KUL)">
+<option value="Toronto (YYZ)">
+</datalist>
 <div class="field">
 <label>Departure Date</label>
 <input type="date" id="departure" required>
