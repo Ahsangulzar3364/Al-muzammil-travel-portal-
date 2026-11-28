@@ -6,66 +6,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Al Muzammil Travel & Tours</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#f3f6fa;color:#172b45}
-header{background:#082b50;color:white;padding:25px 15px;text-align:center}
-header h1{margin:0;font-size:25px}
-header p{color:#d8e8f7}
-.hero{text-align:center;padding:35px 15px;background:#104c78;color:white}
-.hero h2{font-size:27px}
-.container{max-width:600px;margin:25px auto;padding:20px}
-.card{background:white;padding:22px;border-radius:14px;box-shadow:0 3px 15px #ccd5df}
-label{display:block;margin-top:15px;font-weight:bold}
-input,select{width:100%;padding:13px;margin-top:7px;border:1px solid #ccd5df;border-radius:7px;font-size:16px}
-button{width:100%;padding:15px;background:#c99b35;color:white;border:0;border-radius:8px;font-size:17px;font-weight:bold;margin-top:22px}
-footer{text-align:center;background:#082b50;color:white;padding:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f6fa;color:#152b49}
+header{background:#071a35;color:white;text-align:center;padding:28px 15px;border-bottom:4px solid #d6ad58}
+.logo{font-size:28px;font-weight:bold;color:#e8c36e}
+header p{font-size:12px;letter-spacing:3px;margin-top:9px}
+nav{background:#102b4b;text-align:center;padding:15px}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
+.hero{background:linear-gradient(130deg,#071a35,#1d456e);color:white;text-align:center;padding:55px 15px}
+.hero h1{font-size:30px;color:#f0ca75;margin-bottom:15px}
+.hero p{line-height:1.7;font-size:15px}
+.booking{max-width:850px;background:white;margin:25px auto;padding:25px;border-radius:14px;box-shadow:0 5px 20px #0002}
+.booking h2{text-align:center;color:#102b4b;margin-bottom:23px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+label{font-weight:bold;font-size:14px}
+input,select{width:100%;padding:13px;margin-top:8px;border:1px solid #ccd4df;border-radius:7px;font-size:15px}
+button{width:100%;padding:16px;margin-top:22px;border:0;border-radius:7px;background:#d6ad58;color:#10233c;font-size:16px;font-weight:bold;cursor:pointer}
+button:hover{background:#edca7c}
+.services{text-align:center;padding:35px 15px}
+.services h2{margin-bottom:22px;color:#102b4b}
+.cards{max-width:850px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:white;padding:24px 10px;border-radius:10px;box-shadow:0 3px 14px #0001}
+.card strong{display:block;color:#b28a39;margin-bottom:10px}
+footer{background:#071a35;color:white;text-align:center;padding:28px 12px;margin-top:25px}
+footer .logo{margin-bottom:12px}
+footer p{font-size:14px;margin:8px}
+@media(max-width:600px){
+.fields{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr}
+.hero h1{font-size:25px}
+}
 </style>
 </head>
 <body>
 <header>
-<h1>AL MUZAMMIL</h1>
-<p>TRAVEL & TOURS</p>
+<div class="logo">AL MUZAMMIL TRAVEL</div>
+<p>YOUR JOURNEY, OUR PRIORITY</p>
 </header>
+<nav>
+<a href="#">Home</a>
+<a href="#flights">Flights</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
 <section class="hero">
-<h2>Explore The World With Us</h2>
-<p>Your Journey Begins Here!</p>
+<h1>Discover The World With Us</h1>
+<p>Worldwide Flight Booking<br>Reliable Travel Services at Affordable Prices</p>
 </section>
-<div class="container">
-<div class="card">
-<h2>✈ Worldwide Flight Booking</h2>
+<section class="booking" id="flights">
+<h2>✈ Worldwide Flight Search</h2>
 <form id="flightForm">
-<label>From</label>
-<input id="from" placeholder="Departure City" required>
-<label>To</label>
-<input id="to" placeholder="Destination City" required>
-<label>Departure Date</label>
-<input id="date" type="date" required>
-<label>Trip Type</label>
-<select id="trip">
-<option>One Way</option>
-<option>Round Trip</option>
-</select>
-<label>Passengers</label>
+<div class="fields">
+<div><label>From</label><input id="from" placeholder="Departure City / Airport" required></div>
+<div><label>To</label><input id="to" placeholder="Destination City / Airport" required></div>
+<div><label>Departure Date</label><input type="date" id="departure" required></div>
+<div><label>Return Date</label><input type="date" id="return"></div>
+<div><label>Passengers</label>
 <select id="passengers">
-<option>1</option><option>2</option>
-<option>3</option><option>4</option>
-<option>5</option>
-</select>
-<button type="submit">SEARCH FLIGHTS</button>
+<option>1 Passenger</option><option>2 Passengers</option><option>3 Passengers</option><option>4 Passengers</option><option>5 Passengers</option>
+</select></div>
+<div><label>Travel Class</label>
+<select id="travelclass">
+<option>Economy</option><option>Premium Economy</option><option>Business</option><option>First Class</option>
+</select></div>
+</div>
+<button type="submit">REQUEST FLIGHT OPTIONS</button>
 </form>
-<p id="message"></p>
+<p id="message" style="text-align:center;margin-top:15px"></p>
+</section>
+<section class="services" id="services">
+<h2>Our Premium Services</h2>
+<div class="cards">
+<div class="card"><strong>✈ Worldwide Flights</strong>International Air Ticketing</div>
+<div class="card"><strong>🌍 Visa Assistance</strong>Visa Services</div>
+<div class="card"><strong>🕋 Umrah Packages</strong>Affordable Umrah Packages</div>
+<div class="card"><strong>🏨 Hotel Booking</strong>Worldwide Hotel Reservations</div>
+<div class="card"><strong>💼 Travel Support</strong>Professional Assistance</div>
+<div class="card"><strong>🌐 Global Travel</strong>Explore The World</div>
 </div>
-</div>
-<footer>
-<h3>AL MUZAMMIL TRAVEL & TOURS</h3>
-<p>Worldwide Ticketing | Visa | Umrah Packages</p>
-<p>Professional Travel Services</p>
+</section>
+<footer id="contact">
+<div class="logo">AL MUZAMMIL TRAVEL</div>
+<p>Worldwide Ticketing | Visa | Umrah | Hotel Booking</p>
+<p>Shahkot, Pakistan</p>
+<p>Your Journey, Our Priority</p>
 </footer>
 <script>
 document.getElementById("flightForm").addEventListener("submit",function(e){
 e.preventDefault();
-document.getElementById("message").innerText=
-"Your flight search request is ready. Live flight API connection will be added in the next stage.";
+document.getElementById("message").innerText="Your flight request is ready. Please contact our agency to confirm live fares and availability.";
 });
 </script>
 </body>
